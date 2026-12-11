@@ -24,5 +24,5 @@ HTML5, CSS3, JavaScript, JSON, GitHub Pages.
 
 ## Links
 
-- Repository:
+- Repository: https://github.com/krystaphei/cabiaza-krystaphei-portfolio.git
 - Live site:
