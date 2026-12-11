@@ -1,0 +1,96 @@
+{
+  "personalInfo": {
+    "name": "Krysta Phei U. Cabiaza",
+    "displayName": "Kei",
+    "title": "BSIT Student at Caraga State University",
+    "tagline": "Learning, Creating, and Building with Purpose.",
+    "profileImage": "images/me.jpg",
+    "profileAlt": "Portrait of Krysta Phei Cabiaza",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "email": "krystaphei.cabiaza@carsu.edu.ph"
+  },
+  "about": {
+    "paragraphs": [
+      "I'm Krysta, a third year BSIT student at Caraga State University who enjoys balancing study time with the things that make me happy, like games, movies, and time with friends.",
+      "I'm someone who believes in growth, creativity, and continuous learning. I enjoy exploring new things, embracing challenges, and turning simple ideas into something meaningful. Every experience is a chance to grow, and I'm always looking forward to what comes next."
+    ],
+    "interests": ["Exploring UI/UX design", "Frontend development", "Cheerleading/Cheerdancing"],
+    "goals": [
+      "To successfully finish my degree and graduate",
+      "To build a career where I can grow and do what I love",
+      "To keep learning and discovering new things"
+    ]
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/krystaphei" },
+    { "label": "Facebook", "url": "https://www.facebook.com/krysta.cabiaza" }
+  ],
+  "skills": [
+    { "category": "Technical", "items": ["HTML", "CSS", "JavaScript", "Python", "C"] },
+    { "category": "Design", "items": ["Prototyping", "Color & Typography Selection", "Figma"] },
+    { "category": "Personal & Creative", "items": ["Creative Thinking", "Problem-Solving", "Performing Arts", "Choreography"] }
+  ],
+  "projects": [
+    {
+      "title": "Smart Attendance Face Detection",
+      "category": "AI",
+      "description": "A smart attendance system that uses a camera and face detection to find students in the frame and mark them present automatically. It makes taking attendance faster than calling names one by one.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the Smart Attendance Face Detection app recognizing a face",
+      "technologies": ["Python", "OpenCV"],
+      "link": "https://github.com/krystaphei/smart-attendance-face-detection.git",
+      "linkLabel": "View on GitHub"
+    },
+    {
+      "title": "Student Records API",
+      "category": "Backend",
+      "description": "A REST style API for student records, built for my IT 110 course. It creates, reads, updates, and deletes students, validates every request, and answers with JSON and clear HTTP status codes. A small viewer page shows the records in a table.",
+      "image": "images/project2.png",
+      "imageAlt": "Student Records Viewer page showing a table of students",
+      "technologies": ["PHP", "PDO", "MySQL", "JSON", "Postman"],
+      "link": "https://github.com/krystaphei/student-api-main.git",
+      "linkLabel": "View on GitHub"
+    },
+    {
+      "title": "Veterinary Clinic Management System",
+      "category": "Backend",
+      "description": "The backend for a veterinary clinic system, made with a partner as the ITE 18 midterm project. It is built with NestJS and a PostgreSQL database.",
+      "image": "images/project3.png",
+      "imageAlt": "Veterinary Clinic Management System project screenshot",
+      "technologies": ["NestJS", "PostgreSQL"],
+      "link": "https://github.com/junardgumatay-sys/Vet-Clinic-Management-System.git",
+      "linkLabel": "View on GitHub"
+    },
+    {
+      "title": "Nuxt Profile Website",
+      "category": "Frontend",
+      "description": "A two page personal profile website made while learning Nuxt pages, components, and layouts. It is styled with Tailwind CSS.",
+      "image": "images/project4.png",
+      "imageAlt": "Nuxt profile website home page screenshot",
+      "technologies": ["Nuxt", "Tailwind CSS", "JavaScript"],
+      "link": "https://github.com/krystaphei/nuxt-profile.git",
+      "linkLabel": "View on GitHub"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "period": "Currently in 3rd year",
+      "description": "Information Technology (IT) focuses on developing skills in computer systems, programming, networking, and technology to create solutions to real-world problems."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "Science, Technology, Engineering, and Mathematics",
+      "period": "2022-2024",
+      "description": "The STEM strand develops students' knowledge and skills in science, technology, engineering, and mathematics while strengthening their critical thinking and problem-solving abilities."
+    }
+  ],
+  "contact": {
+    "message": "I'd love to connect, share ideas, and hear from you. Send me a message and I will reply as soon as I can."
+  },
+  "footer": {
+    "note": "Built with HTML, CSS, JavaScript, and JSON."
+  }
+}
